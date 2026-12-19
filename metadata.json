@@ -1,0 +1,6 @@
+{
+  "name": "Money Printer Pro",
+  "description": "Short-form video remix studio: split YouTube Shorts or uploaded videos into 3-8s cards, shuffle and auto-trim to target duration, synthesize multilingual Edge TTS narration, mix music, burn subtitles, and render MP4 batches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
